@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <style>
+    .dropdown{
+        position: relative;
+        display: inline-block;
+    }
+   .dropdown-content{
+        display: none;
+        position: absolute;
+        background-color:#f9f9f9;
+        min-width: 140px;
+        box-shadow:0px 8px 16px 0px rgba(0,0,0,0.2);
+        padding: 12px 16px;
+        z-index: 1;
+   }
+   .dropdown:hover .dropdown-content
+   {
+    display:block;
+   }
+
+   input{
+    font-size: 16px;
+    width:350px;
+    border: none;
+    padding-top: 12px;
+    padding-left: 15px;
+    padding-bottom: 12px;
+    padding-right: 15px;
+    border-radius: 30px;
+    box-shadow: 0 1px 5px rgba(0,0,0.25);
+    margin-top: 20px;
+    margin-left: 20px;
+    
+   }
+
+   .one{
+    margin-left: 25px;
+
+   }
+   .two{
+    margin-top: 30px;
+   }
+   .three{
+    margin-top: 15px;
+   }
+   .four{
+    margin-top: 25px;
+   }
+   .five{
+    margin-top: 35px;
+   }
+   body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+.footer-section h3 {
+    color: #878787;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-section p {
+    margin: 5px 0;
+}
+
+.footer-bottom {
+    width: 100vw;
+    margin-left:-50vw;
+    left: 50%;
+    position: relative;
+    border-top: 1px solid #2b3c4e;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.footer-links span {
+    margin-right: 20px;
+   cursor: pointer;
+}
+.zoom-img{
+    transition: transform 0.3s ease;
+}
+.zoom-img:hover{
+    transform:scale(1.1);
+}
+.d{
+    text-decoration: none;
+    color: black;
+}
+   #m{
+    text-decoration: none;
+    color: black;
+   }
+</style>
+    <title>flipkart </title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+   <link rel="icon" href="image/flip.jpg">
+</head>
+    <body>
+    <div>
+    <table border="0" width="100%" height="10%">
+    <tr>
+        <td align="center"><img src="image/logo.jpg" alt="flipkart" width="250px" height="100px"></td>
+        <td align="center"><input type="text" placeholder="🔍Search for Products,Brands and More"></td>
+        <th> <a href="loginpage.html" class="d-inline-block" aria-label="Navigate to next page"><img src="image/login.jpg" alt="login" width="30" height="30"></a><div class="dropdown">
+    <span><a href="loginpage.html" class="d">Login⌄</a></span>
+    <div class="dropdown-content">
+        <p>👤My profile</p>
+        <p>🛒Orders</p>
+        <p>📝Wishlist</p>
+        <p>🎁Gift Cards</p></th>
+        <th><img src="image/cart.jpg" alt="cart" width="30" height="30"><span>Cart</span></th>
+         <th><img src="image/seller.jpg" alt="seller" width="30" height="30"><span>Become a Seller</span></th>
+         <th><img src="image/dot.jpg" alt="dot" width="30" height="30"></th>
+        </tr>
+    </table>
+    <hr>
+    </div>
+    <br><br><br>
+    <table border="0" width="100%" align="center">
+       <div class="container text-center">
+           <tr>
+           <th width="12.5%"> <a href="grocery.html" class="d-inline-block" aria-label="Navigate to next page"><img src="image/kilo.jpg" width="50%"class="zoom-img"></a><p class="one"><a href="grocery.html" class="d">Kilos</p></a></th></div>
+            <th width="12.5%"><a href="mobile.html" class="d-inline-block" aria-label="Navigate to next page"><img src="image/mobiles.png" width="50%"class="zoom-img"></a><p><a href="mobile.html" class="d">Electronics</p></a></th>
+            <th width="12.5%"><a href="next2.html" class="d-inline-block" aria-label="Navigate to next page"><img src="image/fashion.jpg" width="50%"class="zoom-img"><br></a><div class="dropdown">
+    <p>Fashion ⌄</p>
+    <div class="dropdown-content">
+        <p>All</p>
+        <p>Men's T-shirt</p>
+        <p>Men's Casual shirt</p>
+        <p>Men's footwear</p>
+        <p>Women's casual</p>
+        <p>Women's tops</p>
+        <p>Women's footwear</p>
+        <p>Ethinic wear</p>
+        <p>Stylish Footwear</p>
+        <p>Men's T-shirt</p>
+    </div>
+</div></th>
+            <th width="12.5%"><img src="image/electronics.jpg" width="50%"class="zoom-img"><br><div class="dropdown">
+    <p class="two">Electronics⌄</p>
+    <div class="dropdown-content">
+        <p>All</p>
+        <p>Monitor</p>
+        <p>Mobile Phone</p>
+        <p>iphone</p>
+        <p>Mouse</p>
+        <p>ipad</p>
+        <p>Electronic fan</p>
+        <p>Pedestral Fan</p>
+        <p>TV</p>
+        <p>Lights</p>
+    </div>
+</div></th>
+            <th width="12.5%"><img src="image/appliances.webp" width="50%"class="zoom-img"><br><div class="dropdown">
+    <p class="three">Home & Furniture⌄</p>
+    <div class="dropdown-content">
+        <p>Sofa</p>
+        <p>Monitor</p>
+        <p>Mobile Phone</p>
+        <p>iphone</p>
+        <p>Mouse</p>
+        <p>ipad</p>
+        <p>Electronic fan</p>
+        <p>Pedestral Fan</p>
+        <p>TV</p>
+        <p>Lights</p>
+    </div>
+</div></th>
+            <th width="12.5%"><img src="image/flight.jpg" width="50%"class="zoom-img"><p class="four">Flight Bookings</p></th>
+            <th width="12.5%"><img src="image/beauty.webp" width="50%"class="zoom-img"><br><div class="dropdown">
+    <p>Beauty,Toys &More⌄</p>
+    <div class="dropdown-content">
+        <p>All</p>
+        <p>Monitor</p>
+        <p>Mobile Phone</p>
+        <p>iphone</p>
+        <p>Mouse</p>
+        <p>ipad</p>
+        <p>Electronic fan</p>
+        <p>Pedestral Fan</p>
+        <p>TV</p>
+        <p>Lights</p>
+    </div>
+</div></th>
+            <th width="12.5%"><img src="image/two.jpg" width="50%"class="zoom-img"><br><div class="dropdown">
+    <p class="five">Two Wheeler⌄</p>
+    <div class="dropdown-content">
+        <p><a href="bike.html" class="d-inline-block" aria-label="Navigate to next page" id="m">Petrol Vehicle</a></p>
+        <p>Electric Vehicle</p>
+        
+    </div>
+</div></th>   
+        </tr>
+    </table>
+
+<img src="image/b.jpg" width="100%" height="46%">
+<br><br><br>
+     <table border="0" width="100%" height="10%">
+        <tr>
+            <td colspan="3"><h2>Best of Electronics</h2></td>
+        </tr>
+        <tr>
+            <th width="12.5"><img src="image/watch.jpg" width="50%" class="zoom-img"><p>Fastrack Smartwatch</p><p>From &#8377 1798</p></th>
+            <th width="12.5"><img src="image/head.jpg" width="50%" class="zoom-img"><p>Boat Headset</p>From &#8377 2000</p></th>
+            <th width="12.5"><img src="image/moni.png" width="50%" class="zoom-img"><p>Gaming Monitor</p>From &#8377 4000</p></th>
+            <th width="12.5"><img src="image/air.png" width="50%" class="zoom-img"><p>Aircooler</p>From &#8377 2050</p></th>
+            <th width="12.5"><img src="image/pro.png" width="50%"class="zoom-img"><p>projector</p>From &#8377 3500</p></th>
+            <th width="12.5"><img src="image/watch.jpg" width="50%"class="zoom-img"><p>Fastrack Smartwatch</p><p>From &#8377 1798</p></th>
+            <th width="12.5"><img src="image/moni.png" width="50%"class="zoom-img"><p>Gaming Monitor</p>From &#8377 4000</p></th>
+         </tr>
+    </table>
+    <br><br>
+
+     <table border="0" width="100%" height="10%">
+        <tr>
+            <td colspan="3"><h2>Beauty,Food & Toys</h2></td>
+        </tr>
+        <tr>
+            <th width="12.5"><img src="image/nescafe.jpg" width="50%"class="zoom-img"><p>Nescafe</p><p>From &#8377 798</p></th>
+            <th width="12.5"><img src="image/stat.jpg" width="50%"class="zoom-img"><p>Stationary items</p>From &#8377 200</p></th>
+            <th width="12.5"><img src="image/cycle.jpg" width="50%"class="zoom-img"><p>Geared cycle</p>From &#8377 4000</p></th>
+            <th width="12.5"><img src="image/teddy.png" width="50%"class="zoom-img"><p>Teddy</p>From &#8377 205</p></th>
+            <th width="12.5"><img src="image/pro.png" width="50%"class="zoom-img"><p>projector</p>From &#8377 3500</p></th>
+            <th width="12.5"><img src="image/pcc.jpg" width="50%"class="zoom-img"><p>Dell Laptop</p>From &#8377 75000</p></th>
+            <th width="12.5"><img src="image/nescafe.jpg" width="50%"class="zoom-img"><p>Nescafe</p><p>From &#8377 798</p></th>
+         </tr>
+    </table>
+    <br><br>
+   <table border="0" width="100%" height="10%">
+   <tr>
+            <td colspan="3"><h2>Sports,Healthcare &More</h2></td>
+        </tr>
+        <tr>
+            <th width="12.5"><img src="image/dry.jpg" width="50%"class="zoom-img"><p>Dry Nuts</p><p>From &#8377 798</p></th>
+            <th width="12.5"><img src="image/oat.jpg" width="50%"class="zoom-img"><p>Oats</p>From &#8377 200</p></th>
+            <th width="12.5"><img src="image/cycle.jpg" width="50%"class="zoom-img"><p>Geared cycle</p>From &#8377 4000</p></th>
+            <th width="12.5"><img src="image/yoga.png" width="50%"class="zoom-img"><p>Yoga Mat</p>From &#8377 1005</p></th>
+            <th width="12.5"><img src="image/pro.png" width="50%"class="zoom-img"><p>projector</p>From &#8377 3500</p></th>
+             <th width="12.5"><img src="image/stat.jpg" width="50%"class="zoom-img"><p>Stationary items</p>From &#8377 200</p></th>
+            <th width="50"><img src="image/offer.png" width="120%">
+        </tr>
+    </table>
+    <br><br>
+    <table border="0" width="10%">
+        
+        <tr>
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Seasonal Top Picks</font></th></tr>
+                    <th width="12.5"><img src="image/sa1.jpg" width=""350" height="300"class="zoom-img"><p>Women's Casual</p><p>Special Offer</p></th>
+                    <th><img src="image/sa2.jpg" width=""350" height="300"class="zoom-img"><p>Casual Coat</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/sa2.jpg" width=""350" height="300"class="zoom-img"><p>Casual Coat</p><p>Special Offer</p></td>
+                    <th><img src="image/sa1.jpg" width=""350" height="300"class="zoom-img"><p>Women's Coat</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            
+
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Fashions Top Deal</font></th></tr>
+                    <th width="12.5"><img src="image/sa.png"width=""350" height="300"class="zoom-img"><p>Women's Saree</p><p>Min 50% Off</p></th>
+                    <th><img src="image/kurthi.jpg"width=""300" height="300"class="zoom-img"><p>Kurthi</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/kurthi.jpg"width=""300" height="300"class="zoom-img"><p>Kurthi</p><p>Special Offer</p></td>
+                    <th><img src="image/sa.png"width=""300" height="300"class="zoom-img"><p>Fashion Saree</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Shirts Collection</font></th></tr>
+                    <th width="12.5"><img src="image/shirt5.jpg"width=""300" height="300"><p>Women's Shirt</p><p>Special Offer</p></th>
+                    <th width="12.5"><img src="image/ss.png"width="300" height="300"><p>Casual Shirt</p><p>Min 50% Off</p></th></tr>
+                    <th><img src="image/ss.png"width=""300" height="300"><p>Casual Shirt</p><p>Special Offer</p></th>
+                    <th><img src="image/shirt3.jpeg"width=""300" height="300"><p>Women's fashion</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            
+             <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Shirt Mela</font></th></tr>
+                    <th width="12.5"><img src="image/Shirt.png"width="190" height="300"><p>Jacket</p><p>Min 50% Off</p></th>
+            
+                
+                    </tr>
+                    <th><img src="image/shirt4.webp"width="190" height="300"><p>Casual shirt</p><p>Special Offer</p></td>
+                   
+                    
+                    
+                    
+                </table>
+            </td>
+            <br>
+
+        </tr>
+    </table>
+     <table border="0" width="10%">
+         
+        <tr>
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Home Decorartion & More</font></th></tr>
+                    <th width="12.5"><img src="image/decor.jpg"width="190" height="300"><p>Decarative Vase</p><p>Min 50% Off</p></th>
+                    <th><img src="image/decor2.jpg"width="190" height="300"><p>Gold Vase</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/decoe3.jpg"width="190" height="300"><p>Black Vase</p><p>Special Offer</p></td>
+                    <th><img src="image/decor4.jpg"width="190" height="300"><p>Silver Vase</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            
+             <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Dream Catcher</font></th></tr>
+                    <th width="12.5"><img src="image/dream.jpg"width="190" height="300"><p>Dream Catcher</p><p>Min 50% Off</p></th>
+                    <th><img src="image/dream1.jpg"width="190" height="300"><p>Dream Catcher</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/dream2.jpg"width="190" height="300"><p>Dream Catcher</p><p>Special Offer</p></td>
+                    <th><img src="image/dream3.jpg"width="190" height="300"><p>Dream Catcher</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+           <td width="20"></td>
+
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Flats & Slippers</font></th></tr>
+                    <th width="12.5"><img src="image/chap.jpg"width="190" height="300"><p>Jute Flats</p><p>Min 50% Off</p></th>
+                    <th><img src="image/chap1.jpg"width="190" height="300"><p>Modern Flats</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/chap2.jpg"width="190" height="300"><p>Classsic Flats</p><p>Special Offer</p></td>
+                    <th><img src="image/chap3.jpg"width="190" height="300"><p>Trendy Flats</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Watch Collection</font></th></tr>
+                    <th width="12.5"><img src="image/w.jpg"width="190" height="300"><p>Metallic Watch</p><p>Min 50% Off</p></th>
+                    <th><img src="image/w1.jpg"width="190" height="300"><p>Gold Strap Watch</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/w2.jpg"width="190" height="300"><p>Classsic Watch</p><p>Special Offer</p></td>
+                    <th><img src="image/w3.jpg"width="190" height="300"><p>Trendy Watch</p><p>Min 50% Off</p></th>
+
+                </table>
+            </td>
+             
+        </tr>
+    <table border="0" width="10%">
+         
+        <tr>
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Shirt Mela</font></th></tr>
+                    <th width="12.5"><img src="image/Shirt.png"width="190" height="300"><p>Jacket</p><p>Min 50% Off</p></th>
+                    <th><img src="image/shirt4.webp"width="190" height="300"><p>Casual shirt </p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/shirt4.webp"width="190" height="300"><p>Casual shirt</p><p>Special Offer</p></td>
+                    <th><img src="image/Shirt.png"width="190" height="300"><p>Jacket</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            
+             <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Shirts Collection</font></th></tr>
+                    <th width="12.5"><img src="image/shirt5.jpg"width=""300" height="300"><p>Women's Shirt</p><p>Special Offer</p></th>
+                    <th><img src="image/ss.png"width=""300" height="300"><p>Casual Shirt</p><p>Min 50% Off</p></td></tr>
+                    <th><img src="image/ss.png"width=""300" height="300"><p>Casual Shirt</p><p>Special Offer</p></td>
+                    <th><img src="image/shirt3.jpeg"width=""300" height="300"><p>Women's fashion</p><p>Min 50% Off</p></th>
+                    
+                    
+                </table>
+            </td>
+            <td>
+                <table border="0" width="20%">
+                    <tr><th colspan="2"><font size="5">Fashions Top Deal</font></th></tr>
+                    <tr><th width="12.5"><img src="image/sa.png"width=""350" height="300"><p>Women's Saree</p><p>Min 50% Off</p></th></tr>
+                    
+                    <th><img src="image/kurthi.jpg"width=""300" height="300"><p>Kurthi</p><p>Special Offer</p></td>
+                   
+                    
+                    
+                </table>
+            </td>
+             <td>
+                <table border="0" width="20">
+                
+             <th width="12.5"><img src="image/fashion.png"width=""620" height="620"></th>
+               </table>
+               </td>
+        </tr>
+    </table>
+
+    <br>
+   <table border="0" width="100%" height="10%">
+   <tr>
+            <td colspan="3"><h2>Clocks Deal</h2></td>
+        </tr>
+        <tr>
+            <th width="10"><img src="image/c.jpg" width="50%"class="zoom-img"><p>R&P analog Clock</p><p>From &#8377 798</p></th>
+            <th width="10"><img src="image/c1.jpg" width="50%"class="zoom-img"><p>Mauri Clock</p>From &#8377 200</p></th>
+            <th width="10"><img src="image/c2.jpg" width="50%"class="zoom-img"><p>Star Clock</p>From &#8377 400</p></th>
+            <th width="10"><img src="image/c3.jpg" width="50%"class="zoom-img"><p>YO Clock</p>From &#8377 1005</p></th>
+            <th width="10"><img src="image/c4.jpg" width="50%"class="zoom-img"><p>matiz Clock</p>From &#8377 500</p></th>
+             <th width="10"><img src="image/c5.jpg" width="50%"class="zoom-img"><p>Titan Clock</p>From &#8377 200</p></th>
+        </tr>
+    </table>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>ABOUT</h3>
+            <ul>
+                <li>Contact Us</li>
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Flipkart Stories</li>
+                <li>Press</li>
+                <li>Corporate Information</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>GROUP COMPANIES</h3>
+            <ul>
+                <li>Myntra</li>
+                <li>Cleartrip</li>
+                <li>Shopsy</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>HELP</h3>
+            <ul>
+                <li>Payments</li>
+                <li>Shipping</li>
+                <li>Cancellation & Returns</li>
+                <li>FAQ</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>CONSUMER POLICY</h3>
+            <ul>
+                <li>Cancellation & Returns</li>
+                <li>Terms of Use</li>
+                <li>Security</li>
+                <li>Privacy</li>
+                <li>Sitemap</li>
+                <li>Grievance Redressal</li>
+                <li>EPR Compliance</li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Mail Us:</h3>
+            <p>Flipkart Internet Private Limited,</p>
+            <p>Buildings Alyssa, Begonia &</p>
+            <p>Clove Embassy Tech Village,</p>
+            <p>Outer Ring Road, Devarabeesanahalli Village,</p>
+            <p>Bengaluru, 560103,</p>
+            <p>Karnataka, India</p>
+        </div>
+
+  
+        <div class="footer-bottom">
+        <span>© 2007-2025 Flipkart.com</span>
+        <div class="footer-links">
+            <span>Become a Seller</span>
+            <span>Advertise</span>
+            <span>Gift Cards</span>
+            <span>Help Center</span>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html> 

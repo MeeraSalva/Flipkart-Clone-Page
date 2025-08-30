@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Info</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="icon" href="image/flip.jpg">
+  <style>
+     .flipkart-header {
+      background-color: #2874f0;
+      color: white;
+      padding: 10px 20px;
+      height: 60px;
+      width: 1485px;
+      position:fixed;
+    }
+    .flipkart-logo {
+      font-weight: bold;
+      font-size: 24px;
+      padding-left: 200px;
+      padding-top: 4px;
+    }
+    .join-plus {
+      font-size: 12px;
+      display: block;
+      color: yellow;
+      padding: 0;
+      line-height:0;
+      margin: 0;
+      
+      
+    }
+    .search-bar input {
+      width: 400px;
+  
+    }
+    .search-bar {
+         flex-grow: 1;
+         border:none;
+         padding-right: 8px;
+    }
+    .nav-links {
+      gap: 140px;
+    }
+
+    .me-1{
+        color: white;
+       }
+       th.b{
+        padding-top: 60px;
+        padding-left: 30px;
+        padding-right: 30px;
+       }
+    body { font-family: Arial;}
+    form {
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px #ccc;
+      padding: 30px;
+    }
+    input, select, button {
+      width: 50% ;
+      margin: 10px 0;
+      padding: 10px;
+      font-size: 16px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    .gender {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #fff;
+      padding: 20px;
+      border-right: 1px solid #ccc;
+    }
+
+    .sidebar h5 {
+      margin-bottom: 10px;
+      background-color: white;
+      border-radius: 5px;
+      gap: 20px;
+      font-size: 20px;
+    }
+
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 0;
+    }
+
+    .sidebar ul li {
+      margin-bottom: 15px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .main {
+      flex: 1;
+      padding: 30px;
+      background-color: #fff;
+    }
+ .s{
+   color: grey;
+ }
+ .j{
+  margin-left: 25px;
+ }
+
+  </style>
+</head>
+<body>
+   <div class="flipkart-header d-flex align-items-center">
+  <div class="flipkart-logo">
+    Flipkart <br><span class="join-plus">Join Plus➕</span>
+  </div>
+  
+  
+  <div class="search-bar mx-4">
+    <input type="text" class="form-control" placeholder="🔍Search for products, brands and more">
+  </div>
+  
+  <div class="d-flex align-items-center nav-links">
+    <a href="#" class="text-white text-decoration-none">My Account</a>
+    <a href="#" class="text-white text-decoration-none">Become a Seller</a>
+    <a href="#" class="text-white text-decoration-none"><strong>More</strong></a>
+    <a href="#" class="text-white text-decoration-none position-relative">
+      <span class="me-1">Cart</span>
+      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">1</span>
+    </a>
+  </div>
+</div>
+<div>
+<table border="0" width="100%" style="background-color: rgb(240,240,240);">
+  <tr>
+    <th class="b">Electronics</th>
+    <th class="b">Home & Furniture</th>
+    <th class="b">Men</th>
+    <th class="b">Women</th>
+    <th class="b">Baby & Kids</th>
+    <th class="b">TV & Appliances</th>
+    <th class="b">Flights</th>
+    <th class="b">Grocery</th>
+  </tr>
+</table>
+</div>
+<div class="container">
+  <div class="sidebar">
+    <h5 class="hello"><img src="image/nn.png" alt="xx"><strong> Hello</strong></h5><hr>
+    <ul>
+      <li class="s"><img src="image/ll (1).png"> <strong>  My Orders</strong></li><hr>
+      <li  class="s"><img src="image/ll (2).png"><strong>ACCOUNT</strong></li>
+      <li class="j">Profile Information</li>
+      <li class="j">Manage Addresses</li>
+      <li class="j">PAN Card Information</li><hr>
+      <li  class="s"><img src="image/ll (3).png"><strong>PAYMENTS</strong></li>
+      <li class="j">Gift Cards</li>
+      <li class="j">Saved UPI</li>
+      <li class="j">Saved Cards</li><hr>
+      <li  class="s"><img src="image/ll.png"><strong>MY STUFF</strong></li>
+       <li class="j">My Coupons</li>
+      <li class="j">My Wishlist</li>
+      <li class="j">My Review</li><hr>
+    </ul>
+  </div>
+ <div class="main">
+<h2>Personal Information</h2>
+
+
+  <input type="text" id="firstName" placeholder="First Name" required>
+  <input type="text" id="lastName" placeholder="Last Name" required>
+
+  <label>Gender:</label>
+  <div class="gender">
+    <label><input type="radio" name="gender" value="Male" required> Male</label>
+    <label><input type="radio" name="gender" value="Female"> Female</label>
+    <label><input type="radio" name="gender" value="Other"> Other</label>
+  </div>
+
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="text" id="address" placeholder="Address" required>
+  <input type="number" id="pincode" placeholder="Pin Code" required>
+
+  <button type="submit" style="background-color: #2874f0; color: beige;">Submit</button>
+
+</div>
+<div class="info-group">
+      <label>FAQs</label>
+    </div>
+  </div>
+</div>
+
+<script>
+  const loginData = JSON.parse(localStorage.getItem("loginData"));
+  if (loginData) {
+    console.log("Login Data Received on Personal Page:",loginData);
+  }
+
+  document.getElementById("personalForm").addEventListener("submit", function(e) 
+  {
+    e.preventDefault();
+
+    const gender = document.querySelector('input[name="gender"]:checked').value;
+
+    const personalData = {
+      firstName: document.getElementById("firstName").value,
+      lastName: document.getElementById("lastName").value,
+      gender: gender,
+      email: document.getElementById("email").value,
+      address: document.getElementById("address").value,
+      pincode: document.getElementById("pincode").value
+    };
+
+    console.log("Personal Info:", personalData); // ✅ Keep old console logs
+    alert("Submitted! Page will refresh.");
+
+    // ✅ Refresh only the screen (don't clear console or storage)
+    location.reload();
+  });
+</script>
+
+</body>
+</html>
